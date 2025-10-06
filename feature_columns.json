@@ -1,0 +1,20 @@
+[
+  "Is_Weekend",
+  "Match_Type_encoded",
+  "Match_Format_encoded",
+  "Venue_Popularity",
+  "Venue_encoded",
+  "Team_1_Rating",
+  "Team_2_Rating",
+  "Avg_Team_Rating",
+  "Total_Team_Rating",
+  "Has_Star_Players",
+  "Star_Impact_Score",
+  "Match_Importance_encoded",
+  "Is_High_Importance",
+  "Zone_encoded",
+  "Zone_Capacity",
+  "Base_Price",
+  "Price_to_Capacity_Ratio",
+  "Venue_Star_Interaction"
+]

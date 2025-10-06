@@ -1,0 +1,40 @@
+{
+  "model_type": "GradientBoostingRegressor",
+  "n_features": 18,
+  "training_samples": 2720,
+  "test_mae": 4.252892711290212,
+  "test_r2": 0.7741719187947202,
+  "zones": [
+    "Premium",
+    "VIP",
+    "Upper_Deck",
+    "Lower_Deck",
+    "Corporate_Box"
+  ],
+  "match_types": [
+    "IPL",
+    "T20I",
+    "ODI",
+    "Test"
+  ],
+  "feature_names": [
+    "Is_Weekend",
+    "Match_Type_encoded",
+    "Match_Format_encoded",
+    "Venue_Popularity",
+    "Venue_encoded",
+    "Team_1_Rating",
+    "Team_2_Rating",
+    "Avg_Team_Rating",
+    "Total_Team_Rating",
+    "Has_Star_Players",
+    "Star_Impact_Score",
+    "Match_Importance_encoded",
+    "Is_High_Importance",
+    "Zone_encoded",
+    "Zone_Capacity",
+    "Base_Price",
+    "Price_to_Capacity_Ratio",
+    "Venue_Star_Interaction"
+  ]
+}
